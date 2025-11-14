@@ -1,0 +1,12 @@
+pandas
+numpy
+sentence-transformers
+scikit-learn
+networkx
+plotly
+transformers
+fastapi
+uvicorn
+streamlit
+requests
+
